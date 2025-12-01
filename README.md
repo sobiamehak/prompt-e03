@@ -45,28 +45,9 @@ You can use these prompts in:
 ---
 
 ## 🌟 Author
-Created as part of a **Prompt Engineering Assignment – Personal Assistant Project**.
+Created as part of a **Prompt Engineering Assignment – Personal Assistant Project by Sobia Mehak**.
 
 Feel free to ⭐ star the repo and share your feedback!
 
-🎉 Your GitHub Project is Now Ready!
-
-Aap sirf ye steps karein:
-
-✅ Step 1: GitHub par new repo banayein
-
-Name:
-personal-assistant-prompts
-
-✅ Step 2:
-
-3 files upload karein:
-
-✔ README.md
-✔ prompts/scheduling-prompts.md
-✔ prompts/email-drafting-prompts.md
 
 
-
-## Author
-This project was created by Mehak Sobia as part of a Prompt Engineering assignment.
